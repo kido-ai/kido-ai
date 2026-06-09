@@ -29,9 +29,3 @@
 [![](https://img.shields.io/badge/-📜%20Motivational%20Quotes-000)](https://github.com/kido-ai)
 
 ---
-
-### GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=kido-ai&show_icons=true&theme=vue&title_color=2EE8B5&icon_color=dcddde&text_color=dcddde&bg_color=060e14&hide_border=true" alt="GitHub Stats"/>
-
----
