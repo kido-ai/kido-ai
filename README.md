@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech&size=30&letterSpacing=5px&pause=1000&color=2EE8B5&width=650&height=45&lines=Hi%2C+I'm+Jason+Barrientos;Aspiring+Web+Developer+%7C+QA+Testing" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech&size=30&letterSpacing=5px&pause=1000&color=2EE8B5&width=650&height=45&lines=Hi%2C+I'm+Jason+Barrientos;Aspiring+Web+Developer+%7C+QA+Tester" alt="Typing SVG" /></a>
 
 > I'm Jason — an IT student who fell in love with the craft of building for the web. My journey started with curiosity: tweaking code, breaking things, and figuring out why.
 
