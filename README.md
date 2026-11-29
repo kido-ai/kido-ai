@@ -79,15 +79,15 @@
 
 ### Featured Projects
 
-**[NVChess](YOUR-NVCHESS-REPOSITORY-URL)**
+**[NVChess](https://github.com/kido-ai)**
 
 A chess platform featuring game analysis, AI coaching, puzzles, and interactive game management.
 
-**[RFID Vehicle Monitoring and Management System](YOUR-RFID-REPOSITORY-URL)**
+**[RFID Vehicle Monitoring and Management System](https://github.com/kido-ai)**
 
 An RFID-based system designed to monitor visitor vehicles, manage access records, and improve residence security.
 
-**[Hanison Rice & Feeds Store System](YOUR-HANISON-REPOSITORY-URL)**
+**[Hanison Rice & Feeds Store System](https://github.com/kido-ai)**
 
 A web-based ordering and inventory management solution designed to streamline product ordering and store operations.
 
